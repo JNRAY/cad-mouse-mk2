@@ -7,9 +7,14 @@
 #include "StateMachine.h"
 
 void IdleState::enter() {
-  lastUpdateMs_ = 0;
+  lastUpdateUs_ = 0;
   lastActivityMs_ = millis();
-  ledController.setSolid(Config::LED_IDLE_COLOR);
+  if (flashOnEnter_) {
+    flashOnEnter_ = false;
+    ledController.startFlash(Config::LED_IDLE_COLOR);
+  } else {
+    ledController.setSolid(Config::LED_IDLE_COLOR);
+  }
 }
 
 bool IdleState::handleCalibrationRequest() {
@@ -47,6 +52,11 @@ void IdleState::handleSleepTransition(unsigned long now) {
 
 void IdleState::update() {
   inputController.update();
+  ledController.updateFlash();
+  {
+    const uint16_t bits = inputController.buttonBits();
+    ledController.showButtons(bits & 0x0001, bits & 0x0002);
+  }
 
   if (handleCalibrationRequest()) {
     return;
@@ -57,9 +67,11 @@ void IdleState::update() {
     lastActivityMs_ = now;
   }
 
-  const float dt = (lastUpdateMs_ == 0) ? 0.01
-                                        : ((now - lastUpdateMs_) / 1000.0);
-  lastUpdateMs_ = now;
+  // The loop now runs at ~750 Hz, so time steps are measured in microseconds.
+  const unsigned long nowUs = micros();
+  const float dt = (lastUpdateUs_ == 0) ? 0.001
+                                        : ((nowUs - lastUpdateUs_) / 1000000.0);
+  lastUpdateUs_ = nowUs == 0 ? 1 : nowUs;
   runMotionPipeline(dt, now);
   handleSleepTransition(now);
 }

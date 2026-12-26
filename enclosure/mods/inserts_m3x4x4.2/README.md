@@ -16,7 +16,7 @@ Licence : **Creative Commons Attribution-NonCommercial-ShareAlike 4.0 Internatio
 
 Pour le bouton, choisir **soit** `knob_insert.stl` (une seule pièce), **soit** `knob_core_PLA_insert.stl` avec l'habillage TPU.
 
-L'habillage TPU (`knob_cap_TPU.stl`) et le ressort de 0,7 mm (`03_spring_0_7_mm.stl`) viennent du dépôt de Giorgiofox, [dossier `mods`](https://github.com/Giorgiofox/cad-mouse-mk2/tree/main/enclosure/stl/mods). Les autres pièces inchangées sont dans [`enclosure/stl`](../../stl).
+L'habillage TPU ([`knob_cap_TPU.stl`](../../stl/mods/tpu_knob/knob_cap_TPU.stl)) et le ressort de 0,7 mm ([`03_spring_0_7_mm.stl`](../../stl/mods/soft_springs/03_spring_0_7_mm.stl)) sont des pièces de Giorgiofox. Les autres pièces inchangées sont dans [`enclosure/stl`](../../stl).
 
 ## Inserts
 

@@ -8,6 +8,8 @@ This is the second iteration of my DIY CAD Mouse, rebuilt to behave like a real 
 
   Build instructions → [Instructables](https://www.instructables.com/CAD-Mouse-MK2-a-6DoF-Space-Mouse-Using-Magnets)
 
+  Version pour inserts M3 × 4 × 4,2 / M3 heat-set insert version → [enclosure/mods/inserts_m3x4x4.2](./enclosure/mods/inserts_m3x4x4.2/README.md)
+
 <sub>⚠️ There have been several comments raising concerns about the longevity of the PETG spring. If it does not last as expected, a revision of the knob design will be needed.</sub>
 
 [![CC BY-NC-SA 4.0][cc-by-nc-sa-shield]][cc-by-nc-sa]

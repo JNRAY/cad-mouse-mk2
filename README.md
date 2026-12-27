@@ -115,7 +115,7 @@ The script does four things:
 3. Waits for the drive to disappear.
 4. Checks that macOS sees the device again as a SpaceMouse Compact.
 
-Ready-to-flash `.uf2` files, including a provisional version for the 0.8 mm spring (not yet tried on a real board), are in [firmware/prebuilt](./firmware/prebuilt/README.md) (in French, with an English summary).
+Ready-to-flash `.uf2` files, including a provisional version for the 0.8 mm spring (not yet tried on a real board), are in [enclosure/mods/programme](./enclosure/mods/programme/README.md) (in French, with an English summary).
 
 The same 1200-baud trick works on Linux and Windows. Only the drive and port paths in the script are macOS-specific.
 

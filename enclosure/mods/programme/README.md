@@ -26,12 +26,12 @@ L'appareil USB s'appelle ensuite « SpaceMouse Compact ». Sans la carte capteur
 Pour changer de programme ensuite, sur Mac, sans le bouton BOOT, depuis le dossier du dépôt :
 
 ```bash
-tools/flash_macos.sh firmware/prebuilt/CAD-Mouse_programme_ressort-0.8_provisoire.uf2
+tools/flash_macos.sh enclosure/mods/programme/CAD-Mouse_programme_ressort-0.8_provisoire.uf2
 ```
 
 ## Réglages de la version 0,8
 
-D'après les estimations du [README principal](../../README.md#softer-springs), le ressort de 0,8 mm est environ 2,4 fois plus raide à plat et 1,33 fois plus raide en hauteur que celui de 0,6 mm. Seuls les gains changent :
+D'après les estimations du [README principal](../../../README.md#softer-springs), le ressort de 0,8 mm est environ 2,4 fois plus raide à plat et 1,33 fois plus raide en hauteur que celui de 0,6 mm. Seuls les gains changent :
 
 | Mouvement | 0,6 mm | 0,8 mm | Compensation |
 |---|---|---|---|
@@ -44,12 +44,12 @@ Les coefficients `K_TY_RX`, `K2_TY_RX`, `K_TX_RY` et `K2_TX_RY`, qui séparent l
 
 ## Recompiler
 
-Remplacez [`firmware/include/Config.h`](../include/Config.h) par `Config_ressort-0.8_provisoire.h`, en gardant le nom `Config.h`, puis lancez `pio run` à la racine du dépôt. Pour la version d'origine, ne changez rien.
+Remplacez [`firmware/include/Config.h`](../../../firmware/include/Config.h) par `Config_ressort-0.8_provisoire.h`, en gardant le nom `Config.h`, puis lancez `pio run` à la racine du dépôt. Pour la version d'origine, ne changez rien.
 
 Les fichiers `.uf2` fournis ont été compilés avec arduino-cli 1.6.1 plutôt que PlatformIO, avec les mêmes sources, le même noyau [arduino-pico](https://github.com/earlephilhower/arduino-pico) 4.4.2 et ces bibliothèques : XENSIV 3D Magnetic Sensor TLx493D 1.1.2, AceButton 1.10.1, Adafruit NeoPixel 1.16.0, Adafruit TinyUSB 3.4.2.
 
 ## Origine et licence
 
-Programme de [Giorgiofox/cad-mouse-mk2](https://github.com/Giorgiofox/cad-mouse-mk2), dérivé du projet d'origine [sb-ocr/cad-mouse-mk2](https://github.com/sb-ocr/cad-mouse-mk2). Licence **CC BY-NC-SA 4.0**, voir [LICENSE](../../LICENSE). Les bibliothèques citées ci-dessus, incluses dans les `.uf2`, gardent leurs propres licences.
+Programme de [Giorgiofox/cad-mouse-mk2](https://github.com/Giorgiofox/cad-mouse-mk2), dérivé du projet d'origine [sb-ocr/cad-mouse-mk2](https://github.com/sb-ocr/cad-mouse-mk2). Licence **CC BY-NC-SA 4.0**, voir [LICENSE](../../../LICENSE). Les bibliothèques citées ci-dessus, incluses dans les `.uf2`, gardent leurs propres licences.
 
 3Dconnexion est une marque de son propriétaire. Cet appareil n'est pas affilié à 3Dconnexion.

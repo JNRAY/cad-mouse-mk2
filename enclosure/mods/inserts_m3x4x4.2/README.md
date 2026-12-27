@@ -10,6 +10,7 @@ Licence : **Creative Commons Attribution-NonCommercial-ShareAlike 4.0 Internatio
 
 ## Contenu
 
+- [`CAD-Mouse-MK2_emplacement-des-inserts.pdf`](CAD-Mouse-MK2_emplacement-des-inserts.pdf) : une page avec l'emplacement des 16 inserts, les vis utilisées et une image de l'assemblage.
 - `stl/` : les pièces modifiées pour les inserts.
 - `solidcraft/` : l'assemblage SolidCraft avec les inserts. Les vis affichées sont celles du créateur.
 - `orca/` : les projets OrcaSlicer (3MF). L'adresse de l'imprimante a été retirée : indiquez la vôtre.
